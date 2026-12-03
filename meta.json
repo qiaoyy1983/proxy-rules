@@ -1,5 +1,5 @@
 {
-  "build_time": "20261203-051928",
+  "build_time": "20261204-052028",
   "timezone": "Asia/Shanghai",
   "sources": {
     "sing-geosite": {
@@ -12,7 +12,7 @@
     },
     "v2ray-rules-dat": {
       "repo": "Loyalsoldier/v2ray-rules-dat",
-      "tag": "202612012205"
+      "tag": "202612022205"
     }
   },
   "files": [
@@ -68,8 +68,8 @@
     },
     {
       "path": "passwall/geosite.dat",
-      "bytes": 11682985,
-      "sha256": "080c7d6bc0244218f978c0cf9f09f170f583ef4929c1b5a35b771b18255e20be"
+      "bytes": 11692435,
+      "sha256": "5f7d7a179ada8f17ffb77f9189665a8a54aad39d46ec5e9fafd75b62a3e0c680"
     },
     {
       "path": "passwall/geoip.dat",
