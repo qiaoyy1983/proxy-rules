@@ -1,10 +1,10 @@
 {
-  "build_time": "20261205-051928",
+  "build_time": "20261206-051828",
   "timezone": "Asia/Shanghai",
   "sources": {
     "sing-geosite": {
       "repo": "SagerNet/sing-geosite",
-      "tag": "20261203122625"
+      "tag": "20261205032744"
     },
     "sing-geoip": {
       "repo": "SagerNet/sing-geoip",
@@ -12,7 +12,7 @@
     },
     "v2ray-rules-dat": {
       "repo": "Loyalsoldier/v2ray-rules-dat",
-      "tag": "202612032204"
+      "tag": "202612042204"
     }
   },
   "files": [
@@ -48,13 +48,13 @@
     },
     {
       "path": "geo/geosite.db",
-      "bytes": 4032452,
-      "sha256": "9f75db1b5b1c9c850c872d6ad56ef4997df990b92dfe8538abca25f596647d85"
+      "bytes": 4035754,
+      "sha256": "f2304a86b52987833fe999b45db0e531d9e16400194d4c31e8a1c7ec9fb396f5"
     },
     {
       "path": "geo/geosite-cn.db",
-      "bytes": 281771,
-      "sha256": "f0fa57e0535f01a25f4510f37cd8042690fb47898fd0921ca2f94921d55f9949"
+      "bytes": 281646,
+      "sha256": "6cdff50fbc1d63c5b050680c158ffb3b651d7680ea581377d1bbed13f2a6b0a4"
     },
     {
       "path": "geo/geoip.db",
@@ -68,8 +68,8 @@
     },
     {
       "path": "passwall/geosite.dat",
-      "bytes": 11687480,
-      "sha256": "588e797a3ea26dabfe6f3795a06c53568746297a89528534b53214f7b89bfece"
+      "bytes": 11697231,
+      "sha256": "e65ccf5bca015565328595689aff7ccd88ab86e34b34048a9e62df21e80c99b4"
     },
     {
       "path": "passwall/geoip.dat",
